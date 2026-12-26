@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /warehouse
+Disallow: /account
+Disallow: /checkout
+Disallow: /api/
+
+Sitemap: https://livingdesi.com/sitemap.xml

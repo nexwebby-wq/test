@@ -1,0 +1,6 @@
+{
+  "name": "Living Desi",
+  "description": "Indian Roots. Global Style. Premium Indian men's and women's fashion curated in Ahmedabad and delivered internationally to the United States and Canada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
